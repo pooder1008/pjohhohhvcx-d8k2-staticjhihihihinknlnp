@@ -1,5 +1,5 @@
 // Stripe Payment Links - redirect directly to Stripe Checkout
-const STRIPE_PAYMENT_URL = 'https://buy.stripe.com/9B63cof5O8OObmF2hSfEk00';
+const STRIPE_PAYMENT_URL = 'https://buy.stripe.com/bJe6oA8Hq3uu1M53lWfEk02';
 const STRIPE_APEX_PAYMENT_URL = 'https://buy.stripe.com/fZu5kw2j20iieyR4q0fEk01';
 
 // Auto-delivery server URL (Discord OAuth + Stripe webhook)
